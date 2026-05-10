@@ -1,0 +1,6 @@
+@Lab08_Yadira_Zeballos_HostAddress = http://localhost:5126
+
+GET {{Lab08_Yadira_Zeballos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
